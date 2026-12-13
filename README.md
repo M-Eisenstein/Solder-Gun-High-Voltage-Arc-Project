@@ -1,7 +1,7 @@
 # Solder-Gun-High-Voltage-Arc-Project
 A rechargeable high-voltage arc project built into an old solder gun housing. Photos and what I learned, no build instructions.
 
-[Finished build](Finished-Arc-Maker.jpg)
+![Finished build](Finished-Arc-Maker.jpg)
 
 This is a rechargeable li-ion high voltage transformer built into the shell of an old soldering gun. It is capible of creating an arc a few inches.
 
@@ -24,5 +24,5 @@ I was very curiouse on how electicity acctualy works. I learded about transforme
 
 
 
-##Arc
-[Arc](arc.jpg)
+## Arc
+![Arc](arc.jpg)
