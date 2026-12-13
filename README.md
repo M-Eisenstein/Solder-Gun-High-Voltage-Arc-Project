@@ -22,6 +22,7 @@ This was mostly a learning project. Some things were bought, but I really just m
 - I learned about transformers: I learned how there are two different sized coils. A changing current in one creates a magnetic field, then the other one picks up the magnetic field and turns it back into voltage. The ratio of how much wire is in each coil changes the amount.
 - Corona discharge: I learned how it works, and that my first attempt lost arc ability because there was too much metal between where the voltage was made and the tip where it arcs, which created loss.
 - Insulation: I learned how important it is and how it stops unwanted arcs.
+- Batteries: This is also the first project I ever made with a li-ion usb-c charger intigrated, meaning I never need to change the battery.
   
 
 
