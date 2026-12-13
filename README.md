@@ -27,4 +27,4 @@ This was mostly a learning project. Some things were bought, but I really just m
 
 
 ## Arc
-![Arc](arc.jpg)
+![Arc](Arc.jpg)
